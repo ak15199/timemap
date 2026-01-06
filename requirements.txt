@@ -1,4 +1,4 @@
-bokeh==1.4.0
+bokeh==3.8.2
 colorcet==2.0.2
 Click==7.0
 parse==1.14.0
